@@ -120,23 +120,23 @@ Diodes `D2` and `D3` safely discharge the output capacitors if the input supply 
 .
 ├── readme.md
 ├── LICENSE
-├── Triple-Output-Linear-Power-Supply.SVG
+├── Triple-Output-Linear-Power-Supply.PNG
 ├── Triple-Output-Linear-Power-Supply.pdsprj
 └── Triple-Output-Linear-Power-Supply.PDF
 ```
 
-* **🇬🇧 EN:**
-  * `readme.md` : Project documentation.
-  * `LICENSE` : MIT License.
-  * `Triple-Output-Linear-Power-Supply.SVG` : Simulation preview (`+14.4 V`, `+5.01 V`, `−12.6 V`).
-  * `Triple-Output-Linear-Power-Supply.pdsprj` : Proteus 8 project file.
-  * `Triple-Output-Linear-Power-Supply.PDF` : Full schematic (vector PDF).
-* **🇹🇷 TR:**
-  * `readme.md` : Proje dokümantasyonu.
-  * `LICENSE` : MIT Lisansı.
-  * `Triple-Output-Linear-Power-Supply.SVG` : Simülasyon önizlemesi (`+14.4 V`, `+5.01 V`, `−12.6 V`).
-  * `Triple-Output-Linear-Power-Supply.pdsprj` : Proteus 8 proje dosyası.
-  * `Triple-Output-Linear-Power-Supply.PDF` : Devre şemasının tamamı (vektör PDF).
+- **🇬🇧 EN:**
+  - `readme.md` : Project documentation.
+  - `LICENSE` : MIT License.
+  - `Triple-Output-Linear-Power-Supply.PNG` : Simulation preview (`+14.4 V`, `+5.01 V`, `−12.6 V`).
+  - `Triple-Output-Linear-Power-Supply.pdsprj` : Proteus 8 project file.
+  - `Triple-Output-Linear-Power-Supply.PDF` : Full schematic (vector PDF).
+- **🇹🇷 TR:**
+  - `readme.md` : Proje dokümantasyonu.
+  - `LICENSE` : MIT Lisansı.
+  - `Triple-Output-Linear-Power-Supply.PNG` : Simülasyon önizlemesi (`+14.4 V`, `+5.01 V`, `−12.6 V`).
+  - `Triple-Output-Linear-Power-Supply.pdsprj` : Proteus 8 proje dosyası.
+  - `Triple-Output-Linear-Power-Supply.PDF` : Devre şemasının tamamı (vektör PDF).
 
 ---
 
