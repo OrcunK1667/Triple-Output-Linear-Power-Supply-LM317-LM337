@@ -6,7 +6,7 @@
 
 **🇹🇷 TR:** **Proteus 8** ile tasarlanıp simüle edilen analog doğrusal bir DC güç kaynağıdır. Giriş sigortası, ters deşarj koruma diyotları ve LED durum göstergeleriyle birlikte simetrik ayarlanabilir çift çıkış (**+1.25 V – +22 V** ve **−1.25 V – −22 V**) ile sabit **+5 V** lojik besleme hattı sunar.
 
-[Triple-Output-Linear-Power-Supply.SVG]
+![Devre Şeması](Triple-Output-Linear-Power-Supply.PNG)
 
 📄 [Schematic / Devre şeması (PDF)](Triple-Output-Linear-Power-Supply.PDF)
 
